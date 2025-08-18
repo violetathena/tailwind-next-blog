@@ -7,20 +7,17 @@ interface Project {
 
 const projectsData: Project[] = [
   {
-    title: 'A Search Engine',
-    description: `What if you could look up any information in the world? Webpages, images, videos
-    and more. Google has many features to help you find exactly what you're looking
-    for.`,
-    imgSrc: '/static/images/google.png',
-    href: 'https://www.google.com',
+    title: 'Wordle',
+    description: `Wordle is a web-based word game developed by html, css and javascript. The game was original created by Josh Wardle.`,
+    imgSrc: '/static/images/wordle.png',
+    href: 'https://violetathena.github.io/',
   },
   {
-    title: 'The Time Machine',
-    description: `Imagine being able to travel back in time or to the future. Simple turn the knob
-    to the desired date and press "Go". No more worrying about lost keys or
-    forgotten headphones with this simple yet affordable solution.`,
-    imgSrc: '/static/images/time-machine.jpg',
-    href: '/blog/the-time-machine',
+    title: 'Thin OS 9',
+    description: `This is the most recent work in my last company, check out the youtube video.
+    这是我最近一家公司的产品，面向海外客户，请观看youtube视频介绍。`,
+    imgSrc: '/static/images/thinos.png',
+    href: 'https://www.youtube.com/watch?v=xa2EfmIwnFc&t=450s&pp=ygUGdGhpbm9z',
   },
 ]
 
