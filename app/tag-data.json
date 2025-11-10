@@ -2,12 +2,12 @@
   "microsoft-graph-api": 1,
   "azure": 1,
   "authentication": 1,
-  "electron": 1,
-  "nodejs": 1,
   "webcomponents": 1,
   "vue": 1,
   "react": 1,
   "indexeddb": 1,
   "frontend": 1,
-  "caching": 1
+  "caching": 1,
+  "electron": 1,
+  "nodejs": 1
 }

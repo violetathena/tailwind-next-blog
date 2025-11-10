@@ -55,12 +55,12 @@ const Greetings = () => {
           I've been working as a front-end developer for 7 years, with experience at Amerlish
           English, Winning Health, and Dell Technologies.
           <br />
-          我先后在<b>爱美英语</b>，<b>卫宁健康</b>，和<b>戴尔科技</b>工作，至今做前端开发已经7年了。
+          我先后在<b>卫宁健康</b>，和<b>戴尔科技</b>工作。
         </p>
         <p>
-          The world is changing so fast, and I still have so much to learn.
+          The world is changing so fast, and I still have so much to explore.
           <br />
-          技术世界变化太快了，我还有很多东西要学。
+          技术世界变化太快了，还有很多可以探索。
         </p>
         <div className="type-wrap">
           <span style={{ whiteSpace: 'pre' }} ref={el} />
